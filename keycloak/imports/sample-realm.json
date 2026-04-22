@@ -1,0 +1,47 @@
+{
+  "realm": "sample-realm",
+  "enabled": true,
+  "displayName": "Sample Realm",
+  "registrationAllowed": false,
+  "loginWithEmailAllowed": true,
+  "duplicateEmailsAllowed": false,
+  "resetPasswordAllowed": true,
+  "editUsernameAllowed": false,
+  "bruteForceProtected": true,
+  "roles": {
+    "realm": [
+      {
+        "name": "user",
+        "description": "Default sample user role"
+      },
+      {
+        "name": "admin",
+        "description": "Default sample admin role"
+      }
+    ]
+  },
+  "clients": [
+    {
+      "clientId": "sample-web",
+      "name": "Sample Web Client",
+      "description": "Example public client — update redirectUris to match your app URL",
+      "enabled": true,
+      "protocol": "openid-connect",
+      "publicClient": true,
+      "standardFlowEnabled": true,
+      "directAccessGrantsEnabled": true,
+      "rootUrl": "http://10.1.131.199",
+      "baseUrl": "http://10.1.131.199",
+      "redirectUris": [
+        "http://10.1.131.199/*",
+        "http://10.1.131.199:3000/*",
+        "http://localhost:3000/*"
+      ],
+      "webOrigins": [
+        "http://10.1.131.199",
+        "http://10.1.131.199:3000",
+        "http://localhost:3000"
+      ]
+    }
+  ]
+}
